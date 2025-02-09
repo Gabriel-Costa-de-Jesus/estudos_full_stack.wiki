@@ -1,7 +1,7 @@
 # Gabriel Costa de Jesus — Wiki
 
 ## Sobre Mim 🚀
-Desenvolvedor em formação, atualmente cursando **Técnico de Desenvolvimento de Sistemas** no SENAI de Feira de Santana, em um formato semipresencial. Tenho interesse em linguagens de programação como **Python**, **C#**, **JavaScript**, **HTML** e **CSS**, além de prática constante em organização de projetos e uso de ferramentas colaborativas.
+Desenvolvedor em formação, atualmente cursando **Técnico de Desenvolvimento de Sistemas** no SENAI de Feira de Santana, em um formato presencial, sou formado em Técnico de informática. Tenho interesse em linguagens de programação como **Python**, **C#**, **JavaScript**, **HTML** e **CSS**, além de prática constante em organização de projetos e uso de ferramentas colaborativas.
 
 Estou em constante aprendizado, participando de cursos e eventos tanto em plataformas pagas como Udemy quanto em workshops gratuitos como semanas intensivas de programação.
 
