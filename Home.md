@@ -61,7 +61,7 @@ Dentro do repositório, organizei os seguintes cursos:
 ## Explicações dos Exercícios 📝
 Nesta seção, vou documentar explicações detalhadas para cada exercício resolvido, abordando lógica, solução aplicada e dificuldades encontradas.
 - Visualize essa seção clicando no link abaixo abaixo:
-👉 [Visualizar a Wiki](#)  
+👉 [Visualizar a Wiki](https://github.com/Gabriel-Costa-de-Jesus/estudos_full_stack/wiki/CodePath-Wiki-🛠%EF%B8%8F)  
 
 ## Próximos Passos 🛣️
 - Adicionar mais projetos ao repositório
